@@ -37,6 +37,9 @@ public class MainActivity extends Activity {
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setPadding(48, 48, 48, 48);
+        // Keep the initial focus off the text fields, so the keyboard does not pop up on start.
+        root.setFocusable(true);
+        root.setFocusableInTouchMode(true);
 
         status = new TextView(this);
         status.setTextSize(20);
@@ -78,6 +81,7 @@ public class MainActivity extends Activity {
         ScrollView scroll = new ScrollView(this);
         scroll.addView(root);
         setContentView(scroll);
+        root.requestFocus();
 
         requestStoragePermission();
         ReceiverService.start(this);
