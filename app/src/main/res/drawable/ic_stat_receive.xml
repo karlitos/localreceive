@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status bar icon: the symbol only (status bar icons are drawn as a white silhouette). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:scaleX="1.25" android:scaleY="1.25" android:pivotX="54" android:pivotY="54">
+        <group android:rotation="0" android:pivotX="54" android:pivotY="54">
+            <path android:fillColor="#FFFFFF" android:pathData="M45,20L63,20L54,33Z" />
+        </group>
+        <group android:rotation="45" android:pivotX="54" android:pivotY="54">
+            <path android:fillColor="#FFFFFF" android:pathData="M45,20L63,20L54,33Z" />
+        </group>
+        <group android:rotation="90" android:pivotX="54" android:pivotY="54">
+            <path android:fillColor="#FFFFFF" android:pathData="M45,20L63,20L54,33Z" />
+        </group>
+        <group android:rotation="135" android:pivotX="54" android:pivotY="54">
+            <path android:fillColor="#FFFFFF" android:pathData="M45,20L63,20L54,33Z" />
+        </group>
+        <group android:rotation="180" android:pivotX="54" android:pivotY="54">
+            <path android:fillColor="#FFFFFF" android:pathData="M45,20L63,20L54,33Z" />
+        </group>
+        <group android:rotation="225" android:pivotX="54" android:pivotY="54">
+            <path android:fillColor="#FFFFFF" android:pathData="M45,20L63,20L54,33Z" />
+        </group>
+        <group android:rotation="270" android:pivotX="54" android:pivotY="54">
+            <path android:fillColor="#FFFFFF" android:pathData="M45,20L63,20L54,33Z" />
+        </group>
+        <group android:rotation="315" android:pivotX="54" android:pivotY="54">
+            <path android:fillColor="#FFFFFF" android:pathData="M45,20L63,20L54,33Z" />
+        </group>
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M41,54A13,13 0,1 0,67 54A13,13 0,1 0,41 54Z" />
+    </group>
+</vector>

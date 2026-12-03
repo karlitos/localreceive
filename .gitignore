@@ -1,0 +1,11 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+
+# Signing material must never be committed
+*.p12
+*.jks
+*.keystore
+*.pem

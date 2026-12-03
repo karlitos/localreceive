@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocalReceive</string>
+    <string name="default_alias">Bilderrahmen</string>
+
+    <string name="status_running">Empfängt als „%1$s“</string>
+    <string name="status_address">IP: %1$s · Port: %2$d</string>
+    <string name="status_tls_pending">Verschlüsselung: Zertifikat wird vorbereitet…</string>
+    <string name="status_tls_on">Verschlüsselung: HTTPS (HTTP wird ebenfalls angenommen)</string>
+    <string name="status_tls_off">Verschlüsselung: nicht verfügbar, nur HTTP</string>
+    <string name="status_no_wifi">keine WLAN-Verbindung</string>
+
+    <string name="label_alias">Gerätename (wie in LocalSend angezeigt)</string>
+    <string name="label_folder">Zielordner</string>
+    <string name="label_pin">PIN (leer lassen für keine PIN)</string>
+    <string name="label_videos">Auch Videos annehmen</string>
+    <string name="label_keep_awake">WLAN wach halten</string>
+    <string name="hint_keep_awake">Hält eine WLAN-Sperre und die CPU wach, damit das Gerät auch bei ausgeschaltetem Bildschirm erreichbar bleibt. Empfohlen für Dauerbetrieb am Netzteil, im Akkubetrieb ausschalten.</string>
+    <string name="button_save">Speichern und neu starten</string>
+    <string name="toast_saved">Gespeichert</string>
+    <string name="toast_empty">Name und Ordner dürfen nicht leer sein</string>
+
+    <string name="notification_channel">Empfang</string>
+    <string name="notification_title">LocalReceive: %1$s</string>
+    <string name="notification_text">Speichert nach %1$s</string>
+</resources>

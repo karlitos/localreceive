@@ -1,0 +1,49 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Release signing comes from environment variables (set by CI from GitHub secrets).
+// Without them the release APK is built unsigned.
+def signingKeystore = System.getenv('SIGNING_KEYSTORE')
+def hasSigning = signingKeystore != null && new File(signingKeystore).isFile()
+
+android {
+    namespace 'dev.karlitos.localreceive'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'dev.karlitos.localreceive'
+        minSdk 21
+        targetSdk 33
+        versionCode 3
+        versionName '1.0.0'
+    }
+
+    signingConfigs {
+        release {
+            if (hasSigning) {
+                storeFile file(signingKeystore)
+                storeType 'pkcs12'
+                storePassword System.getenv('SIGNING_STORE_PASSWORD')
+                keyAlias System.getenv('SIGNING_KEY_ALIAS')
+                keyPassword System.getenv('SIGNING_STORE_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig hasSigning ? signingConfigs.release : null
+        }
+    }
+
+    lint {
+        checkReleaseBuilds false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

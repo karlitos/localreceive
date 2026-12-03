@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocalReceive</string>
+    <string name="default_alias">Picture Frame</string>
+
+    <string name="status_running">Receiving as “%1$s”</string>
+    <string name="status_address">IP: %1$s · Port: %2$d</string>
+    <string name="status_tls_pending">Encryption: preparing certificate…</string>
+    <string name="status_tls_on">Encryption: HTTPS (HTTP also accepted)</string>
+    <string name="status_tls_off">Encryption: unavailable, HTTP only</string>
+    <string name="status_no_wifi">no Wi-Fi connection</string>
+
+    <string name="label_alias">Device name (as shown in LocalSend)</string>
+    <string name="label_folder">Target folder</string>
+    <string name="label_pin">PIN (leave empty for no PIN)</string>
+    <string name="label_videos">Also accept videos</string>
+    <string name="label_keep_awake">Keep Wi-Fi awake</string>
+    <string name="hint_keep_awake">Holds a Wi-Fi lock and keeps the CPU awake, so the device stays reachable with the screen off. Recommended for always-on devices on power; turn off on battery.</string>
+    <string name="button_save">Save and restart</string>
+    <string name="toast_saved">Saved</string>
+    <string name="toast_empty">Name and folder must not be empty</string>
+
+    <string name="notification_channel">Receiver</string>
+    <string name="notification_title">LocalReceive: %1$s</string>
+    <string name="notification_text">Saving to %1$s</string>
+</resources>

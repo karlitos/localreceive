@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <title>LocalReceive</title>
+  <defs>
+    <polygon id="a" points="45,20 63,20 54,33" fill="#FFFFFF"/>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="#0B7A66"/>
+  <use href="#a"/>
+  <use href="#a" transform="rotate(45 54 54)"/>
+  <use href="#a" transform="rotate(90 54 54)"/>
+  <use href="#a" transform="rotate(135 54 54)"/>
+  <use href="#a" transform="rotate(180 54 54)"/>
+  <use href="#a" transform="rotate(225 54 54)"/>
+  <use href="#a" transform="rotate(270 54 54)"/>
+  <use href="#a" transform="rotate(315 54 54)"/>
+  <circle cx="54" cy="54" r="13" fill="#FFFFFF"/>
+</svg>
